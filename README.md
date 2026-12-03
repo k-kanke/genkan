@@ -62,3 +62,5 @@ docker run --rm -p 8080:8080 genkan
 
 素のCSS（`src/styles.css`）。フォントは Noto Sans JP / JetBrains Mono（`@fontsource` で同梱、オフライン可）。
 <!-- genkan task check -->
+
+homelab の claude-code Pod から作成
